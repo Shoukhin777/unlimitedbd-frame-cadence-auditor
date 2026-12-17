@@ -1,0 +1,9 @@
+# UnlimitedBD Frame Cadence Auditor
+
+> Audit decoded presentation timestamps for uneven intervals, repeated timestamps and gaps relative to an explicit target frame rate.
+
+- [README](README.md): usage and limitations.
+- [Metadata](project-metadata.json): discovery and integration contract.
+- [Core](core.py): audit function.
+
+Presentation timestamp spacing, not actual image movement or playback-device performance. Variable-frame-rate footage may be intentional. Media mode uses reported average FPS; supply explicit target via JSON for release policy.

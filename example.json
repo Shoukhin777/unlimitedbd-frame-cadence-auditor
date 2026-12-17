@@ -1,0 +1,11 @@
+{
+  "timestamps_us": [
+    0,
+    33333,
+    66667,
+    100000,
+    166667
+  ],
+  "target_fps": 30,
+  "tolerance_fraction": 0.15
+}
